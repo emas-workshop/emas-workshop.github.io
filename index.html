@@ -29,7 +29,20 @@ description: The EMAS workshop series. Explore workshops, proceedings, the steer
   <div class="section-heading"><p class="eyebrow">Our community</p><h2 id="committee-heading">Steering<br class="desktop-break"> committee</h2><p>The committee grew from the three founding workshops.</p></div>
   <div class="section-content">
     <ul class="people-list">{% for person in site.data.committee.current %}{% include person.html %}{% endfor %}</ul>
-    <details class="archive-disclosure former-members" id="former-members"><summary>Former members <span class="summary-meta">{{ site.data.committee.former | size }}</span><span class="chevron" aria-hidden="true"></span></summary><ul class="people-list">{% for person in site.data.committee.former %}{% include person.html %}{% endfor %}</ul></details>
+    <details class="archive-disclosure former-members" id="former-members"><summary>Former members <span class="summary-meta">{{ site.data.committee.former | size }}</span><span class="chevron" aria-hidden="true"></span></summary><ul class="people-list">
+      {% for person in site.data.committee.former %}
+        <li class="person">
+          <div class="person-name">{{ person.name | escape }}</div>
+          <span class="person-meta">
+            {{ person.country | escape }}
+            {% if person.origin != '' %}
+              <span class="separator">·</span>
+              {{ person.origin | escape }}
+            {% endif %}
+          </span>
+        </li>
+      {% endfor %}
+    </ul></details>
   </div>
 </section>
 <section id="work" class="content-section" aria-labelledby="resources-heading">
