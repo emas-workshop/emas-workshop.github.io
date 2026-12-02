@@ -100,43 +100,31 @@
     },
     {
       "name": "Jürgen Dix",
-      "url": "https://www.ifi.tu-clausthal.de/abteilungen/computational-intelligence/members/leader/prof-dr-juergen-dix",
-      "email": "dix@tu-clausthal.de",
       "country": "Germany",
       "origin": "ProMAS"
     },
     {
       "name": "Paolo Giorgini",
-      "url": "http://disi.unitn.it/~pgiorgio/",
-      "email": "paolo.giorgini@unitn.it",
       "country": "Italy",
       "origin": "AOSE"
     },
     {
       "name": "Ingrid Nunes",
-      "url": "http://www.inf.ufrgs.br/~ingridnunes/",
-      "email": "ingridnunes@inf.ufrgs.br",
       "country": "Brazil",
       "origin": ""
     },
     {
       "name": "Tran Cao Son",
-      "url": "http://www.cs.nmsu.edu/~tson/",
-      "email": "tson@cs.nmsu.edu",
       "country": "USA",
       "origin": "DALT"
     },
     {
       "name": "M. Birna Van Riemsdijk",
-      "url": "http://mmi.tudelft.nl/~birna/",
-      "email": "m.b.vanRiemsdijk@tudelft.nl",
       "country": "Netherlands",
       "origin": "DALT"
     },
     {
       "name": "Gerhard Weiss",
-      "url": "http://www.weiss-gerhard.info/",
-      "email": "gerhard.weiss@maastrichuniversity.nl",
       "country": "Netherlands",
       "origin": "AOSE"
     },
@@ -149,8 +137,6 @@
     },
     {
       "name": "Rym Zalila-Wenkstern",
-      "url": "http://www.utdallas.edu/~rmili/",
-      "email": "rymw@utdallas.edu",
       "country": "USA",
       "origin": ""
     }
